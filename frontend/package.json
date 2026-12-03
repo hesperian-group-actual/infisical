@@ -125,7 +125,7 @@
     "@storybook/addon-docs": "^9.1.9",
     "@storybook/react-vite": "^9.1.9",
     "@stylistic/eslint-plugin": "^2.12.1",
-    "@tailwindcss/postcss": "^4.1.14",
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.15",
     "@tanstack/eslint-plugin-router": "^1.87.6",
     "@tanstack/router-devtools": "^1.87.9",
